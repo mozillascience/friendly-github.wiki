@@ -93,6 +93,7 @@ Now create folder and upload image file into it.
 * Need to have learned hashtags for commenting
 * Need to be introduced to YAML
 
+---
 
 TLDR: I'm going to have folks follow along to apply a "supported" theme, update the config file, and edit the markdown to create text. This should be relatively quick, maybe ~20 minutes.
 
