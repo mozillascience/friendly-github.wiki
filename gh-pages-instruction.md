@@ -58,17 +58,17 @@ Does the URL work? No. Needs gh-pages branch.
 Then create gh-pages branch from master  
 Then delete other branches except gh-pages. Use branches tab (next to commits).
 
-Task 1  
+### Task 1  
 Rename the fork: Settings --> Repo name
 
 
-Task 2  
+### Task 2  
 Change title in _config  
 Can see green check mark in commits  
 http://yourusername.github.io/projectname/
 
 
-Task 3 (could be demo)  
+### Task 3 (could be demo)  
 “Working with Pages” (quick-start guide)  
 https://mmistakes.github.io/minimal-mistakes/docs/pages/   
 Pre-supposes you know how to create a .md file with yaml. Less than ideal.  
@@ -82,7 +82,7 @@ Update navigation.yml
 * Uncomment the ‘about’  
 * Correct the URL
 
-Task 4 (could be demo)  
+### Task 4 (could be demo)  
 Add image to new page. Wizard: https://pixabay.com/en/wizard-sorcerer-lego-action-figure-1662948/   
 Look at sample posts. Find “Markup: Image Alignment”  
 Now find it in repo. We know it’s a Post. We can see made Jan 10, 2013.  
