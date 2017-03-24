@@ -16,6 +16,7 @@ Remove template content from readme.md
 Add some content using markdown. For example, a list. Some notes. A few headings.  
 What are some limitations of using a supported theme?
 * Having one long page is not going to work. We want separate pages for each module.  
+
 “Supported” themes make it easy to publish a page. However, you have little control.  
 I can use any Jekyll theme. However, too many files to use the web interface. So I will demo command line here.
 
